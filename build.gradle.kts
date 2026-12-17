@@ -40,7 +40,7 @@ dependencies {
     implementation("net.thenextlvl:i18n:2.0.0")
     implementation("net.thenextlvl:interfaces:0.5.1")
 
-    implementation("dev.faststats.metrics:bukkit:0.31.0")
+    implementation("dev.faststats.metrics:bukkit:0.33.1")
     implementation("org.bstats:bstats-bukkit:3.2.1")
 }
 
