@@ -8,8 +8,6 @@ public final class Permissions {
     public static final String NIGHT_VISION = "builders.util.night-vision";
     public static final String NO_CLIP = "builders.util.no-clip";
     public static final String POTTERY = "builders.util.pottery-designer";
-    public static final String SLABS = "builders.util.slabs";
     public static final String TPGM3 = "builders.util.tpgm3";
-    public static final String TRAPDOOR = "builders.util.trapdoor";
     public static final String UTILS = "builders.util.gui";
 }

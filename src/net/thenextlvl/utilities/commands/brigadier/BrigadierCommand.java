@@ -1,16 +1,12 @@
 package net.thenextlvl.utilities.commands.brigadier;
 
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
-import com.mojang.brigadier.context.CommandContext;
-import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
-import io.papermc.paper.command.brigadier.argument.resolvers.ArgumentResolver;
 import net.thenextlvl.utilities.UtilitiesPlugin;
 import net.thenextlvl.utilities.utils.Commands.Command;
 import org.jspecify.annotations.Nullable;
 
-import java.util.Optional;
 
 public abstract class BrigadierCommand {
     public final UtilitiesPlugin plugin;
@@ -30,20 +26,5 @@ public abstract class BrigadierCommand {
 
     protected boolean canUse(final CommandSourceStack source) {
         return permission == null || source.getSender().hasPermission(permission);
-    }
-
-    public <T> Optional<T> tryGetArgument(final CommandContext<CommandSourceStack> context, final String name, final Class<T> type) {
-        try {
-            return Optional.of(context.getArgument(name, type));
-        } catch (final IllegalArgumentException e) {
-            if (e.getMessage().equals("No such argument '" + name + "' exists on this command"))
-                return Optional.empty();
-            throw e;
-        }
-    }
-
-    public <T> Optional<T> resolveArgument(final CommandContext<CommandSourceStack> context, final String name, final Class<? extends ArgumentResolver<T>> type) throws CommandSyntaxException {
-        final var resolver = tryGetArgument(context, name, type).orElse(null);
-        return resolver != null ? Optional.of(resolver.resolve(context.getSource())) : Optional.empty();
     }
 }

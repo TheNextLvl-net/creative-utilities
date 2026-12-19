@@ -31,7 +31,7 @@ final class PatternSelector {
     private static final short MAX_PATTERN_AMOUNT = 16;
     private static final UtilitiesPlugin plugin = JavaPlugin.getPlugin(UtilitiesPlugin.class);
 
-    public static PaginatedInterface<PatternType> getInstance(final ItemStack banner, final DyeColor color) {
+    static PaginatedInterface<PatternType> getInstance(final ItemStack banner, final DyeColor color) {
         final var patterns = RegistryAccess.registryAccess()
                 .getRegistry(RegistryKey.BANNER_PATTERN).stream()
                 .filter(type -> !type.equals(PatternType.BASE))

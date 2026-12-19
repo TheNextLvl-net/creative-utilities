@@ -41,7 +41,7 @@ import java.nio.file.Path;
 import java.util.Locale;
 
 public final class UtilitiesPlugin extends JavaPlugin {
-    public static final ErrorTracker ERROR_TRACKER = ErrorTracker.contextAware();
+    private static final ErrorTracker ERROR_TRACKER = ErrorTracker.contextAware();
 
     private final Key key = Key.key("utilities", "translations");
     private final Path translations = getDataPath().resolve("translations");

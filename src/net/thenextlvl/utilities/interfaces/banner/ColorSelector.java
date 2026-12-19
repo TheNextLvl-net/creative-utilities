@@ -21,7 +21,7 @@ final class ColorSelector {
             .toList();
     private static final UtilitiesPlugin plugin = JavaPlugin.getPlugin(UtilitiesPlugin.class);
 
-    public static Interface getInstance(final ItemStack banner) {
+    static Interface getInstance(final ItemStack banner) {
         return Interface.builder()
                 .title(player -> plugin.bundle().component("gui.title.banner.color", player))
                 .layout(Layout.builder(
