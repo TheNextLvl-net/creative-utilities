@@ -1,0 +1,42 @@
+name: "CreativeUtilities"
+version: "${version}"
+api-version: "1.21.5"
+main: "net.thenextlvl.utilities.UtilitiesPlugin"
+load: "STARTUP"
+authors: ["Ktar5", "Arcaniax", "NonSwag"]
+website: "${url}"
+provides: ["Builders-Utilities"]
+folia-supported: true
+dependencies:
+  server:
+    FastAsyncWorldEdit:
+      load: "BEFORE"
+      required: false
+      join-classpath: true
+permissions:
+  additions.command.no-clip:
+    description: "backwards compatibility for the new permission schema"
+    children: ["builders.util.no-clip"]
+  builders.util.advanced-fly: {}
+  builders.util.advancedfly:
+    description: "backwards compatibility for the new permission schema"
+    children: ["builders.util.advanced-fly"]
+  builders.util.air-placing: {}
+  builders.util.banner: {}
+  builders.util.color: {}
+  builders.util.gui: {}
+  builders.util.night-vision: {}
+  builders.util.nightvision:
+    description: "backwards compatibility for the new permission schema"
+    children: ["builders.util.night-vision"]
+  builders.util.no-clip: {}
+  builders.util.noclip:
+    description: "backwards compatibility for the new permission schema"
+    children: ["builders.util.no-clip"]
+  builders.util.pottery-designer: {}
+  builders.util.slabs:
+    default: "true"
+  builders.util.tpgm3:
+    default: "true"
+  builders.util.trapdoor:
+    default: "true"

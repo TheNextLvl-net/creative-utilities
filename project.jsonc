@@ -1,0 +1,47 @@
+{
+  "$schema": "https://github.com/java-package-manager/jpm/releases/latest/download/project.schema.json",
+  "name": "creative-utilities",
+  "group": "net.thenextlvl",
+  "version": "1.5.0",
+  "license": "GPL-3.0-or-later",
+  "url": "https://thenextlvl.net/docs/creativeutilities",
+  "java": 25,
+  "target": 21,
+  "minify": true,
+  "javacArgs": [
+    "--add-reads", "dev.faststats.bukkit=paper.api"
+  ],
+  "relocate": {
+    "org.bstats": "net.thenextlvl.utilities.metrics.bstats",
+    "dev.faststats": "net.thenextlvl.utilities.metrics.faststats"
+  },
+  "runtime": {
+    "dev.faststats.metrics:bukkit": "^0.33.1",
+    "net.thenextlvl.core:files": "4.0.0-pre1",
+    "net.thenextlvl.version-checker:modrinth-paper": "^1.0.2",
+    "net.thenextlvl:i18n": "^2.0.0",
+    "net.thenextlvl:interfaces": "^0.6.1",
+    "org.bstats:bstats-bukkit": "^3.2.1"
+  },
+  "dev": {
+    "io.papermc.paper:paper-api": "26.4+"
+  },
+  "repositories": [
+    "https://repo.thenextlvl.net/releases/",
+    "https://repo.thenextlvl.net/snapshots/",
+    "https://repo.papermc.io/repository/maven-public/"
+  ],
+  "extensions": {
+    "github:java-package-manager/jpm-changeset": "^0.9.0",
+    "github:java-package-manager/jpm-format": "^0.17.3",
+    "github:java-package-manager/mc-publish": "^0.7.0"
+  },
+  "filter": ["paper-plugin.yml"],
+  "scripts": {
+    "faststats-token": {
+      "run": "mkdir -p \"$JPM_GENERATED/META-INF/faststats\" && printf %s \"${FASTSTATS_TOKEN:-$(cat faststats.token 2>/dev/null)}\" | tr -d '[:space:]' > \"$JPM_GENERATED/META-INF/faststats/CreativeUtilities.token\"",
+      "generates": "resources",
+      "inputs": ["faststats.token"]
+    }
+  }
+}

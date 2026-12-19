@@ -19,9 +19,9 @@ We aim to be always up-to-date and use new technology instead of hanging on to o
 
 ## Links
 
-* [Download](https://modrinth.com/project/zAcZq5oV#download)
-* [Discord](https://thenextlvl.net/discord)
-* [Issues](https://github.com/TheNextLvl-net/creative-utilities/issues)
+- [Download](https://modrinth.com/project/zAcZq5oV#download)
+- [Discord](https://thenextlvl.net/discord)
+- [Issues](https://github.com/TheNextLvl-net/creative-utilities/issues)
 
 # Building
 
