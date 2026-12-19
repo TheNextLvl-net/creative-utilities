@@ -7,6 +7,7 @@
   "url": "https://thenextlvl.net/docs/creativeutilities",
   "java": 25,
   "target": 21,
+  "package": "bundle",
   "javacArgs": [
     "--add-reads", "dev.faststats.bukkit=paper.api"
   ],
