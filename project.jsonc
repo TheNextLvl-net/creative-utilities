@@ -7,7 +7,6 @@
   "url": "https://thenextlvl.net/docs/creativeutilities",
   "java": 25,
   "target": 21,
-  "minify": true,
   "javacArgs": [
     "--add-reads", "dev.faststats.bukkit=paper.api"
   ],
