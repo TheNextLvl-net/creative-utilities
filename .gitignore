@@ -133,3 +133,4 @@ checkstyle.xml
 classes/
 docs/
 build/
+faststats.token
