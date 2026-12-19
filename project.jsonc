@@ -2,7 +2,7 @@
   "$schema": "https://github.com/java-package-manager/jpm/releases/latest/download/project.schema.json",
   "name": "creative-utilities",
   "group": "net.thenextlvl",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "license": "GPL-3.0-or-later",
   "url": "https://thenextlvl.net/docs/creativeutilities",
   "java": 25,
